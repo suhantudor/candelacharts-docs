@@ -370,3 +370,4 @@
 * [Bitcoin & Crypto](investing/bitcoin-and-crypto/README.md)
   * [Altseason Index](investing/bitcoin-and-crypto/altseason-index.md)
   * [Bitcoin ETF Flows](investing/bitcoin-and-crypto/bitcoin-etf-flows.md)
+  * [Bitcoin S2F Cycle Model](investing/bitcoin-and-crypto/bitcoin-s2f-cycle-model.md)
