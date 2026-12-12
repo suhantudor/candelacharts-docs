@@ -348,6 +348,7 @@
   * [Macro Stress Index](investing/macro-and-liquidity/macro-stress-index.md)
   * [Macro Horizon Model](investing/macro-and-liquidity/macro-horizon-model.md)
   * [Shiller PE Ratio](investing/macro-and-liquidity/shiller-pe-ratio.md)
+  * [Market Cycle Model](investing/macro-and-liquidity/market-cycle-model.md)
 * [Momentum & Trend](investing/momentum-and-trend/README.md)
   * [Vertex Oscillator](investing/momentum-and-trend/vertex-oscillator.md)
   * [Z-Deviation Waves](investing/momentum-and-trend/z-deviation-waves.md)
