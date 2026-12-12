@@ -1,3 +1,7 @@
+---
+icon: moon-first-quarter
+---
+
 # Market Cycle Model
 
 {% hint style="info" %}
